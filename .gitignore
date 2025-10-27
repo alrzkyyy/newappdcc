@@ -1,0 +1,5 @@
+# biar .env ga keupload
+.env
+
+# biar node_modules ga keupload (soalnya gede banget)
+node_modules

@@ -1,0 +1,21 @@
+{
+  "name": "discord-gemini-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord untuk bantuan tugas sekolah dengan Gemini AI",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js"
+  },
+  "keywords": ["discord", "bot", "gemini", "ai", "education"],
+  "author": "You",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@google/generative-ai": "^0.2.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
